@@ -1,0 +1,6 @@
+@DepInj_HostAddress = http://localhost:5157
+
+GET {{DepInj_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
